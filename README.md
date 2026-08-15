@@ -1,3 +1,5 @@
+
+
 ## 简介
 
 基于`single-spa`的实现库`qiankun`搭建的微前端架构示例,主应用为`React`,子应用接入`React`/`Vue`/`Angular`/`jQuery `主流前端框架。
@@ -378,7 +380,7 @@ export async function unmount(props: Object) {
 先安装 `@angular-builders/custom-webpack` 插件
 
 ```
-npm i @angular-builders/custom-webpack@9.2.0 -D
+npm i @angular-builders/custom-webpack@^13.0.0 -D
 ```
 
 在根目录增加 `custom-webpack.config.js`
